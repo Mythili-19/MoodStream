@@ -1,0 +1,8 @@
+{
+  "name": "Copy of MoodStream AI",
+  "description": "An advanced mood-based music recommendation system that uses facial recognition, voice analysis, and text-based emotion detection to curate the perfect playlist.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
